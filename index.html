@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Relay · Launchpad</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><div class="brand"><i></i>Relay</div><span class="slash">/</span><strong>Launchpad</strong><div class="grow"></div><div id="online"></div><label id="profile"><select id="who" aria-label="Switch identity"><option>Maya</option><option>Leo</option><option>Sam</option></select></label></header>
+<main>
+<section>
+<nav><button data-page="Editor">Editor</button><button data-page="Board">Board</button><button data-page="Review">Review <small id="count"></small></button><div class="grow"></div><button id="history">History</button></nav>
+<div id="editor">
+<div class="bar"><span id="branch"></span><span id="base"></span><div class="grow"></div><span id="dirty"></span><button id="save" class="primary">Save draft</button></div>
+<div id="tabs"></div>
+<div id="code"><pre id="lines"></pre><div class="stack"><pre id="paint"></pre><textarea id="source" aria-label="File contents" spellcheck="false" wrap="off"></textarea></div></div>
+<div class="bar preview"><strong id="previewLabel">Live preview</strong><span>Landing page</span><div class="grow"></div><button id="expand" aria-label="Toggle preview size"></button></div>
+<div id="hero"><div><b id="badge"></b><h1></h1><p id="subtitle"></p><strong id="action"></strong></div><svg id="art" viewBox="-150 -150 300 300" aria-hidden="true"></svg></div>
+</div>
+<div id="other" hidden></div>
+</section>
+<aside><div class="chathead"><strong>Team chat</strong><div class="grow"></div><span id="sync">Connecting</span></div>
+<div id="messages"></div>
+<div id="compose"><button id="suggest">Try a headline change</button><form id="chat"><textarea id="message" maxlength="2000" placeholder="Message the team…" aria-label="Message the team"></textarea><div><span id="mode"></span><button class="primary" aria-label="Send message" id="send"></button></div></form></div></aside>
+</main>
+<dialog><form id="modal"></form></dialog><div role="status" id="notice" hidden></div>
+<script type="module" src="app.js"></script></body></html>

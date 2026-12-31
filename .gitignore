@@ -1,0 +1,29 @@
+# Local workspace snapshots and temporary writes
+.relay/
+.relay-test-*/
+
+# Local secrets and credentials
+.env
+.env.*
+.envrc
+*.env
+.npmrc
+.netrc
+.aws/
+.ssh/
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*
+secrets*
+
+# Dependencies, logs and test outputs
+node_modules/
+*.log
+*.tmp
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+*.tap
